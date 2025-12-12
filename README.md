@@ -17,9 +17,9 @@
 │   ├── EDA.ipynb - Exploratory data analysis
 │   └── gnn_mat_prop.ipynb - Training and testing pipeline
 ├── presentation.pdf - Final presentation
-├── pyproject.toml
+├── pyproject.toml - Contains dependency list
+├── report.pdf - Final report
 ├── README.md
-├── scripts
 └── utils/
     ├── evaluation.py - Functions for evaluation (post-training)
     ├── processing.py - Functions for preparing graph data
@@ -29,6 +29,9 @@
 ## Interactive Web Application
 ![Web app preview](images/web_app_preview.png)
 To run the web application, simply run `./run_app.py` and either Ctrl+Click or paste the application server into your web browser.
+
+## Testing
+Run `./test.sh` to run tests on the utility functions used during the training/testing portion of model development.
 
 
 ## Contributors:
