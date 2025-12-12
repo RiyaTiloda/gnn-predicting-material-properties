@@ -251,8 +251,8 @@ def load_models():
                            hidden_neurons=128, dropout=0.1).to(DEVICE)
 
     # Define checkpoint paths
-    gcn_checkpoint = os.path.join(ROOT_DIR, 'notebooks', 'saved_models', 'gnn_gcn_checkpoint.pth')
-    gat_checkpoint = os.path.join(ROOT_DIR, 'notebooks', 'saved_models', 'gnn_attention_checkpoint.pth')
+    gcn_checkpoint = os.path.join(ROOT_DIR, 'models', 'saved_models', 'gnn_gcn_checkpoint.pth')
+    gat_checkpoint = os.path.join(ROOT_DIR, 'models', 'saved_models', 'gnn_attention_checkpoint.pth')
 
     # Load state dictionaries
     gcn.load_state_dict(torch.load(gcn_checkpoint, map_location=DEVICE)['model_state_dict'])
